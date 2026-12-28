@@ -129,10 +129,8 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
   const counters = [...carousel.querySelectorAll('[data-current]')];
   const previous = carousel.querySelector('[data-prev]');
   const next = carousel.querySelector('[data-next]');
-  const playButton = carousel.querySelector('[data-play]');
   let index = 0;
   let intervalId = null;
-  let userPaused = reduceMotion;
   const update = (newIndex) => {
     index = (newIndex + slides.length) % slides.length;
     slides.forEach((slide, slideIndex) => {
@@ -142,45 +140,15 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
     });
     counters.forEach((counter) => { counter.textContent = String(index + 1).padStart(2, '0'); });
   };
-  const stopTimer = () => { if (intervalId) window.clearInterval(intervalId); intervalId = null; };
   const startTimer = () => {
-    if (reduceMotion || userPaused || intervalId) return;
+    if (reduceMotion || intervalId) return;
     intervalId = window.setInterval(() => update(index + 1), 5600);
   };
   previous?.addEventListener('click', () => update(index - 1));
   next?.addEventListener('click', () => update(index + 1));
-  playButton?.addEventListener('click', () => {
-    userPaused = !userPaused;
-    playButton.setAttribute('aria-pressed', String(userPaused));
-    playButton.setAttribute('aria-label', `${userPaused ? 'Resume' : 'Pause'} image sequence`);
-    playButton.textContent = userPaused ? '▶' : 'Ⅱ';
-    if (userPaused) stopTimer(); else startTimer();
-  });
-  if (playButton && reduceMotion) {
-    playButton.disabled = true;
-    playButton.setAttribute('aria-pressed', 'true');
-    playButton.setAttribute('aria-label', 'Automatic image changes are disabled by your reduced motion preference');
-  }
-  carousel.addEventListener('mouseenter', stopTimer);
-  carousel.addEventListener('mouseleave', startTimer);
-  carousel.addEventListener('focusin', stopTimer);
-  carousel.addEventListener('focusout', (event) => { if (!carousel.contains(event.relatedTarget)) startTimer(); });
   update(0);
   startTimer();
 });
-
-const logoMarquee = document.querySelector('.oem-marquee');
-const logoMarqueeToggle = document.querySelector('[data-marquee-toggle]');
-if (logoMarquee && logoMarqueeToggle) {
-  let paused = reduceMotion;
-  const updateMarquee = () => {
-    logoMarquee.classList.toggle('is-paused', paused);
-    logoMarqueeToggle.setAttribute('aria-pressed', String(paused));
-    logoMarqueeToggle.innerHTML = `${paused ? 'Resume' : 'Pause'} logo movement <span aria-hidden="true">${paused ? '▶' : 'Ⅱ'}</span>`;
-  };
-  updateMarquee();
-  logoMarqueeToggle.addEventListener('click', () => { paused = !paused; updateMarquee(); });
-}
 
 const projectFilters = document.querySelectorAll('.filter-button');
 const projectRecords = document.querySelectorAll('.project-record[data-category]');
@@ -231,27 +199,6 @@ if ('IntersectionObserver' in window && counters.length && !reduceMotion) {
   counters.forEach((counter) => counterObserver.observe(counter));
 }
 
-const contactForm = document.querySelector('#contact-form');
-if (contactForm) {
-  contactForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-    if (!contactForm.reportValidity()) return;
-    const values = new FormData(contactForm);
-    const subject = `Project enquiry — ${values.get('name')}`;
-    const body = [
-      `Name: ${values.get('name')}`,
-      `Company: ${values.get('company') || 'Not provided'}`,
-      `Email: ${values.get('email')}`,
-      `Phone: ${values.get('phone') || 'Not provided'}`,
-      `Service of interest: ${values.get('service')}`,
-      '',
-      'Project message:',
-      values.get('message'),
-    ].join('\n');
-    const status = document.querySelector('#form-status');
-    status.textContent = 'Opening your email application with the enquiry draft. It will only be sent after you review and send it.';
-    status.classList.add('is-ready');
-    window.location.href = `mailto:info@autodesng.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  });
-}
-
+document.querySelector('#contact-form')?.addEventListener('submit', (event) => {
+  event.preventDefault();
+});
