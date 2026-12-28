@@ -47,10 +47,10 @@
 .hero-slide figcaption{position:absolute;top:18px;left:18px;z-index:2;color:#fff;font:7px/1.5 var(--mono);letter-spacing:.09em;text-shadow:0 1px 5px rgba(0,0,0,.7)}
 .hero-image-wrap:after{z-index:1}
 .hero-slider .motion-reticle,.hero-slider .motion-readout{z-index:2}
-.hero-slider-controls{position:absolute;z-index:4;right:16px;bottom:50px;display:flex;align-items:center;gap:8px;color:#fff;font:8px var(--mono);letter-spacing:.06em}
+.hero-slider-controls{position:absolute;z-index:4;right:16px;bottom:16px;display:flex;align-items:center;gap:8px;color:#fff;font:8px var(--mono);letter-spacing:.06em}
 .hero-slider-controls button,.project-motion-controls button{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(241,240,233,.65);border-radius:50%;background:rgba(11,32,40,.16);color:#fff;font:17px var(--body);cursor:pointer;transition:background .2s,color .2s,transform .2s}
 .hero-slider-controls button:hover,.project-motion-controls button:hover{background:var(--orange);border-color:var(--orange);color:#0b2028;transform:translateY(-2px)}
-.hero-slider-controls .image-caption{z-index:4}
+
 .hero-slider [data-current]{color:var(--orange)}
 .project-motion{overflow:hidden;background:var(--mineral)}
 .project-motion-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(28px,6vw,88px);align-items:center;padding-top:clamp(42px,6vw,84px)}
@@ -87,7 +87,7 @@
 @keyframes oem-slide{to{transform:translateX(-50%)}}
 
 @media(max-width:1060px){.primary-nav{gap:clamp(12px,1.8vw,22px)}.site-header{gap:10px}.header-tools{gap:4px}.header-tools button{padding:0 8px}.header-tools .tool-label{display:none}}
-@media(max-width:760px){.site-search-panel{top:68px}.site-search-form{grid-template-columns:1fr auto auto;gap:6px}.site-search-form input{height:46px;padding:0 12px;font-size:12px}.site-search-form button{height:46px;padding:0 12px}.site-search-form .search-close{width:42px}.search-results{grid-template-columns:1fr}.hero-slider-controls{right:11px;bottom:52px;gap:5px}.hero-slider-controls button{width:29px;height:29px}.hero-slide figcaption{left:12px;top:12px}.project-motion-layout{grid-template-columns:1fr;gap:28px}.project-motion-copy{max-width:none}.project-motion-copy h2{font-size:clamp(52px,14vw,82px)}.project-motion-frame{aspect-ratio:1.02}.project-motion-slide figcaption{left:12px;right:12px;bottom:11px;font-size:6px}.oem-heading{grid-template-columns:1fr;gap:20px;padding:48px 0 28px}.oem-heading h2{font-size:clamp(50px,13vw,78px)}.oem-track-group figure{flex-basis:136px;width:136px;height:120px}.oem-track-group img{height:84px}.oem-footer{align-items:flex-start;flex-direction:column}}
+@media(max-width:760px){.site-search-panel{top:68px}.site-search-form{grid-template-columns:1fr auto auto;gap:6px}.site-search-form input{height:46px;padding:0 12px;font-size:12px}.site-search-form button{height:46px;padding:0 12px}.site-search-form .search-close{width:42px}.search-results{grid-template-columns:1fr}.hero-slider-controls{right:11px;bottom:16px;gap:5px}.hero-slider-controls button{width:29px;height:29px}.hero-slide figcaption{left:12px;top:12px}.project-motion-layout{grid-template-columns:1fr;gap:28px}.project-motion-copy{max-width:none}.project-motion-copy h2{font-size:clamp(52px,14vw,82px)}.project-motion-frame{aspect-ratio:1.02}.project-motion-slide figcaption{left:12px;right:12px;bottom:11px;font-size:6px}.oem-heading{grid-template-columns:1fr;gap:20px;padding:48px 0 28px}.oem-heading h2{font-size:clamp(50px,13vw,78px)}.oem-track-group figure{flex-basis:136px;width:136px;height:120px}.oem-track-group img{height:84px}.oem-footer{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.hero-slide,.project-motion-slide{transition:none;transform:none;clip-path:none}.project-motion-controls{scroll-behavior:auto}.oem-track{animation:none;transform:none}.oem-marquee{overflow-x:auto;overscroll-behavior-inline:contain}}
 :root[data-theme="dark"] .project-motion-copy>p:not(.eyebrow){color:rgba(241,240,233,.76)}
 :root[data-theme="dark"] .project-motion-controls{color:#f1f0e9}
@@ -167,7 +167,7 @@ p{ text-wrap:pretty; }
   .hero-bottom{gap:12px}
   .hero-bottom p{max-width:220px;font-size:12px}
   .hero-image-wrap{height:105vw;min-height:270px;max-height:410px;margin:0 0 28px}
-  .hero-slider-controls{right:12px;bottom:42px;gap:6px}
+  .hero-slider-controls{right:12px;bottom:14px;gap:6px}
   .hero-slider-controls button,.project-motion-controls button{width:40px;height:40px}
   .image-caption{display:grid;gap:2px;left:12px;right:12px;bottom:11px;font-size:6px}
   .motion-reticle{width:58px;height:58px}
