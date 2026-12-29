@@ -448,3 +448,143 @@ main h2{width:100%;text-align:center;text-wrap:balance}
 .approach-copy{width:min(100%,760px);margin-inline:auto;padding-top:0}
 .service-detail-main h2,.industry-copy h2,.contact-details h2,.contact-form-wrap h2{align-self:center}
 .additional-copy{margin-inline:auto}
+
+/* Professional section rhythm: a centered heading, then readable content */
+:root{--section-heading-size:clamp(30px,3.45vw,48px);--section-heading-line:1.12}
+main h2:not(.keep-editorial){width:min(100%,980px);max-width:980px;margin:0 auto clamp(18px,2.4vw,30px);font-family:var(--display);font-size:var(--section-heading-size);font-weight:600;line-height:var(--section-heading-line);letter-spacing:-.045em;text-align:center;text-wrap:balance}
+main .section-pad{padding-block:clamp(62px,7.5vw,108px);padding-inline:var(--gutter)}
+.section-kicker{justify-content:center;align-items:center;text-align:center;gap:10px;margin-inline:auto}
+.section-kicker>span:last-child{margin-left:0;text-align:center}
+.intro-layout{display:block;padding:clamp(44px,6vw,78px) 0 clamp(34px,5vw,68px)}
+.intro-main{width:min(100%,1040px);max-width:1040px;margin-inline:auto}
+.intro-main>.eyebrow{text-align:center}
+.intro-main h2{margin:18px auto 24px}
+.intro-text{max-width:700px;margin:0 auto 20px;text-align:left}
+.cap-heading{padding:clamp(42px,5vw,68px) 0 clamp(28px,3.5vw,42px);text-align:center}
+.cap-heading h2{margin:0 auto}
+.work-heading,.industry-lead,.projects-intro-layout,.values-title{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-items:start;gap:18px;text-align:center}
+.work-heading{padding:0 0 clamp(30px,4vw,48px)}
+.projects-intro-layout{padding:0 0 clamp(30px,4vw,48px)}
+.industry-lead{padding:0 0 clamp(30px,4vw,48px)}
+.values-title{padding:clamp(40px,5vw,62px) 0 30px}
+.work-heading h2,.industry-lead h2,.projects-intro-layout h2,.values-title h2{max-width:100%;margin:0 auto}
+.work-heading>p,.industry-lead>p,.projects-intro-layout>p,.values-title>p{width:min(100%,650px);max-width:650px;margin:0;text-align:left}
+.client-heading,.oem-heading{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+.client-heading{padding:clamp(34px,4.5vw,58px) 0 30px}
+.client-heading h2,.oem-heading h2{max-width:980px;margin:0 auto}
+.oem-heading{padding:clamp(34px,4.5vw,58px) 0 30px}
+.statement-layout>div{margin-inline:auto}
+.approach-page-head{text-align:center}
+.approach-layout{grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,42px);padding:clamp(60px,7vw,92px) 0}
+.approach-layout>div:first-child{text-align:center}
+.approach-copy{width:min(100%,760px);margin-inline:auto;padding-top:0}
+.approach-lead{max-width:660px;margin:0 auto clamp(24px,3vw,38px);text-align:left}
+.service-detail{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);grid-template-rows:auto auto;align-items:center;gap:clamp(28px,4vw,46px) clamp(28px,6vw,86px);padding:clamp(62px,7.5vw,108px) var(--gutter)}
+.service-heading{grid-column:1/-1;grid-row:1;width:100%;padding-bottom:clamp(20px,3vw,34px);border-bottom:1px solid var(--line);text-align:center}
+.service-heading h2{margin:0 auto}
+.service-heading h2 em{font-style:normal;color:#8e9f9d}
+.service-detail-main{grid-column:1;grid-row:2;max-width:720px}
+.service-detail-main>p:not(.eyebrow){max-width:680px;font-size:15px;line-height:1.72}
+.service-detail-graphic,.engineering-drawing{grid-column:2;grid-row:2;align-self:center;width:100%;max-width:none;margin:0;min-height:260px}
+.industry-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);min-height:0}
+.industry-heading{grid-column:1/-1;grid-row:1;padding:clamp(34px,5vw,58px) var(--gutter) clamp(28px,4vw,44px);background:var(--mineral);text-align:center}
+.industry-heading .eyebrow{margin:0 0 12px;color:#748789}
+.industry-heading h2{margin:0 auto}
+.industry-heading h2 em{font-style:normal;color:#8e9f9d}
+.industry-image{grid-column:1;grid-row:2;min-height:430px}
+.industry-copy{grid-column:2;grid-row:2;justify-content:center;padding:clamp(36px,5vw,74px);}
+.industry-copy>p:not(.eyebrow){max-width:600px;font-size:15px;line-height:1.72}
+.refinery-block .industry-heading{background:#e2e5dd}
+.refinery-block .industry-copy{grid-column:2;grid-row:2}
+.refinery-block .industry-image{grid-column:1;grid-row:2}
+.additional-copy{margin-inline:auto}
+.additional-copy h2{margin:0 auto 24px}
+.project-filters{justify-content:center;margin-top:8px}
+.page-cta h2{margin:0 auto clamp(28px,4vw,50px)}
+.contact-final h2{margin:0 auto clamp(28px,4vw,48px)}
+@media(max-width:760px){
+  :root{--section-heading-size:clamp(28px,6.2vw,36px)}
+  main .section-pad{padding-block:56px;padding-inline:var(--gutter)}
+  .intro-layout{padding:42px 0 34px}
+  .intro-text{max-width:620px;font-size:15px}
+  .service-detail{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:22px;padding:56px var(--gutter)}
+  .service-heading{grid-column:1;grid-row:auto;padding-bottom:18px}
+  .service-detail-main{grid-column:1;grid-row:auto;max-width:none}
+  .service-detail-graphic,.engineering-drawing{grid-column:1;grid-row:auto;min-height:clamp(190px,52vw,300px);max-width:100%;width:100%;margin:0 auto}
+  .industry-block{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto}
+  .industry-heading{grid-column:1;grid-row:1;padding:34px var(--gutter) 25px}
+  .industry-image,.refinery-block .industry-image{grid-column:1;grid-row:2;min-height:clamp(245px,65vw,390px)}
+  .industry-copy,.refinery-block .industry-copy{grid-column:1;grid-row:3;padding:34px var(--gutter) 42px}
+  .industry-copy>p:not(.eyebrow){font-size:14px}
+  .work-heading,.projects-intro-layout,.industry-lead{gap:16px}
+  .work-heading>p,.industry-lead>p,.projects-intro-layout>p,.values-title>p{width:min(100%,620px)}
+  .client-heading,.oem-heading{padding:30px 0 24px}
+}
+@media(max-width:374px){main h2:not(.keep-editorial){letter-spacing:-.035em}}:root[data-theme="dark"] .industry-heading .eyebrow{color:var(--mist)}
+:root[data-theme="dark"] .refinery-block .industry-heading,:root[data-theme="dark"] .refinery-block .industry-copy{background:var(--graphite);color:var(--mineral)}
+
+/* Section headers sit above their content, with reading copy kept to a comfortable measure. */
+.assembly-heading,.project-motion-heading,.metrics-heading,.approach-heading,.statement-heading,.approach-page-head,.values-title,.mission-heading,.additional-heading,.contact-content-heading,.contact-location-heading{width:min(100%,1040px);margin:0 auto clamp(28px,4vw,50px);display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.assembly-heading .eyebrow,.project-motion-heading .eyebrow,.metrics-heading .eyebrow,.approach-heading .eyebrow,.statement-heading .eyebrow,.approach-page-head .eyebrow,.values-title .eyebrow,.mission-heading .eyebrow,.additional-heading .eyebrow,.contact-content-heading .eyebrow,.contact-location-heading .eyebrow{margin:0;color:var(--orange);font:600 10px/1.4 var(--mono);letter-spacing:.12em}
+main .assembly-heading h2,main .project-motion-heading h2,main .metrics-heading h2,main .approach-heading h2,main .statement-heading h2,main .approach-page-head h2,main .values-title h2,main .mission-heading h2,main .additional-heading h2,main .contact-content-heading h2,main .contact-location-heading h2{width:min(100%,980px);max-width:980px;margin:0 auto;font:600 clamp(32px,4.3vw,56px)/1.08 var(--display);letter-spacing:-.055em;text-align:center;text-wrap:balance}
+main .assembly-heading h2 em,main .project-motion-heading h2 em,main .metrics-heading h2 em,main .approach-heading h2 em,main .statement-heading h2 em,main .approach-page-head h2 em,main .values-title h2 em,main .mission-heading h2 em,main .additional-heading h2 em,main .contact-content-heading h2 em,main .contact-location-heading h2 em{font-style:normal;color:var(--orange)}
+.assembly-heading{padding:0 0 clamp(26px,3.5vw,44px);border-bottom:1px solid rgba(241,240,233,.16)}
+.assembly-layout{margin-top:clamp(28px,4vw,48px)}
+.assembly-copy{max-width:620px}
+.assembly-copy>p:not(.eyebrow){max-width:56ch;font-size:15px;line-height:1.72}
+.project-motion-heading{margin-bottom:clamp(22px,3vw,38px)}
+.project-motion-layout{align-items:center}
+.project-motion-copy{max-width:520px}
+.project-motion-copy>p:not(.eyebrow){max-width:52ch}
+.cap-heading{width:min(100%,1040px);margin:0 auto clamp(28px,4vw,48px);padding:0 0 clamp(24px,3.5vw,40px);border-bottom:1px solid rgba(241,240,233,.16);display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.cap-heading>.eyebrow{margin:0;color:var(--mist);font:600 10px/1.4 var(--mono);letter-spacing:.12em}
+main .cap-heading h2{width:min(100%,980px);font-size:clamp(38px,6vw,76px);line-height:.98;letter-spacing:-.07em}
+.work-heading{padding-bottom:clamp(30px,4vw,48px)}
+.home-metrics .metrics-heading,.metrics-section:not(.home-metrics) .metrics-heading{margin-bottom:clamp(34px,5vw,62px)}
+.metrics-grid{margin-inline:auto}
+.approach-layout{padding:0;}
+.approach-copy{width:min(100%,900px)}
+.approach-lead{max-width:64ch}
+.statement-heading{margin-bottom:clamp(24px,3.5vw,42px)}
+.statement-layout{padding:0}
+.statement-layout>div{width:min(100%,760px)}
+.statement-layout p{max-width:68ch;font-size:16px;line-height:1.78}
+.approach-page-head{padding:0;margin-bottom:clamp(30px,4vw,48px)}
+.values-title{padding:0;margin-bottom:clamp(28px,4vw,48px)}
+.values-title>p:last-child{width:min(100%,640px);max-width:640px;margin:4px 0 0;text-align:center}
+.mission-heading{margin-bottom:clamp(28px,4vw,44px)}
+.mission-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}
+.mission-heading{grid-column:1/-1}
+.mission-card,.vision-card{min-width:0}
+.additional-heading{grid-column:1/-1;margin-bottom:0}
+.industry-additional{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-content:start}
+.additional-copy{width:min(100%,760px);margin:0 auto;text-align:center}
+.additional-copy>p{max-width:64ch;margin:0 auto;text-align:left}
+.additional-index{width:min(100%,1040px);margin:clamp(18px,3vw,30px) auto 0}
+.contact-content-heading{margin-bottom:clamp(28px,4vw,48px)}
+.contact-location{padding:clamp(62px,7vw,96px) var(--gutter)}
+.contact-location-heading{margin-bottom:clamp(24px,3.5vw,42px)}
+.location-grid{display:block;width:min(100%,1200px);margin-inline:auto}
+.location-map{width:100%;min-height:clamp(300px,42vw,560px)}
+.location-map iframe{display:block;width:100%;height:clamp(300px,42vw,560px);border:0}
+main .contact-form-wrap h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1;margin:0 auto 18px}
+main .vision-card h2{width:auto;max-width:none;margin:0;text-align:left;font-size:var(--type-vision);line-height:1.12;letter-spacing:normal}
+:root[data-theme="dark"] .assembly-heading .eyebrow,:root[data-theme="dark"] .project-motion-heading .eyebrow,:root[data-theme="dark"] .metrics-heading .eyebrow,:root[data-theme="dark"] .approach-heading .eyebrow,:root[data-theme="dark"] .statement-heading .eyebrow,:root[data-theme="dark"] .approach-page-head .eyebrow,:root[data-theme="dark"] .values-title .eyebrow,:root[data-theme="dark"] .mission-heading .eyebrow,:root[data-theme="dark"] .additional-heading .eyebrow,:root[data-theme="dark"] .contact-content-heading .eyebrow,:root[data-theme="dark"] .contact-location-heading .eyebrow{color:var(--mist)}
+@media(max-width:760px){
+  .assembly-heading,.project-motion-heading,.metrics-heading,.approach-heading,.statement-heading,.approach-page-head,.values-title,.mission-heading,.additional-heading,.contact-content-heading,.contact-location-heading{margin-bottom:24px;gap:9px}
+  main .assembly-heading h2,main .project-motion-heading h2,main .metrics-heading h2,main .approach-heading h2,main .statement-heading h2,main .approach-page-head h2,main .values-title h2,main .mission-heading h2,main .additional-heading h2,main .contact-content-heading h2,main .contact-location-heading h2{font-size:clamp(29px,7.2vw,42px);line-height:1.08;letter-spacing:-.045em}
+  .assembly-heading{padding-bottom:22px}
+  .assembly-layout{margin-top:22px}
+  .cap-heading{margin-bottom:24px;padding-bottom:22px}
+  main .cap-heading h2{font-size:clamp(32px,8.2vw,50px)}
+  .mission-section{grid-template-columns:minmax(0,1fr);gap:14px}
+  .mission-heading{grid-column:1}
+  main .contact-form-wrap h2{font-size:clamp(26px,6vw,32px)}
+  .additional-index{margin-top:14px}
+  .contact-location{padding-block:56px}
+  .location-map{min-height:clamp(250px,72vw,420px)}
+  .location-map iframe{height:clamp(250px,72vw,420px)}
+}
+@media(max-width:374px){
+  main .assembly-heading h2,main .project-motion-heading h2,main .metrics-heading h2,main .approach-heading h2,main .statement-heading h2,main .approach-page-head h2,main .values-title h2,main .mission-heading h2,main .additional-heading h2,main .contact-content-heading h2,main .contact-location-heading h2{font-size:28px;letter-spacing:-.035em}
+}
