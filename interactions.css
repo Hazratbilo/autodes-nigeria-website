@@ -37,6 +37,7 @@
 .search-results span{color:rgba(241,240,233,.7);font-size:10px;line-height:1.5}
 .search-empty{grid-column:1/-1;color:rgba(241,240,233,.75);font-size:12px}
 :root[data-theme="dark"] .site-search-panel{background:#172d35;color:#f1f0e9}
+:root[data-theme="dark"] .site-search-form .search-close{color:#f1f0e9}
 
 /* Image sequences replace the homepage film with real AutoDES imagery. */
 .hero-slider{position:absolute;z-index:0;inset:0;overflow:hidden}
@@ -177,7 +178,7 @@ p{ text-wrap:pretty; }
   .section-kicker>span:last-child{margin-left:auto;text-align:right}
   .intro-layout{padding:48px 0 42px}
   .intro-main h2,.work-heading h2,.approach h2,.partner h2{font-size:clamp(37px,10vw,52px);overflow-wrap:normal}
-  .statement-layout{grid-template-columns:34px minmax(0,1fr);gap:12px}
+  .statement-layout{grid-template-columns:minmax(0,1fr);gap:0}
   .statement-layout h2{font-size:clamp(35px,10vw,46px);overflow-wrap:normal}
   .page-cta h2{font-size:clamp(43px,13.5vw,64px);overflow-wrap:normal}
   .cap-heading h2{font-size:clamp(52px,14vw,68px)}
@@ -275,6 +276,17 @@ p{ text-wrap:pretty; }
 
 .values-list small{grid-column:1}
 
+/* Dark theme accents keep key values legible on the deep blue surfaces. */
+:root[data-theme="dark"] .metric strong,
+:root[data-theme="dark"] .approach-steps strong{color:var(--orange)}
+:root[data-theme="dark"] .approach-steps p{color:rgba(241,240,233,.86)}
+:root[data-theme="dark"] .metric-note{color:rgba(241,240,233,.78)}
+:root[data-theme="dark"] .service-path strong{color:var(--orange)}
+
+:root[data-theme="dark"] .location-card>strong{color:var(--petrol)}
+
+
+.projects-visual .drawing-wave{position:absolute;left:18px;right:18px;top:50%;height:72px;transform:translateY(-50%);border-top:0}
 /* Shared type rules with explicit viewport bands for each device class. */
 :root{
   --type-copy:14px;
@@ -357,7 +369,7 @@ p{ text-wrap:pretty; }
   .cap-row>div{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:20px;min-width:0}
   .cap-row p{font-size:14px;line-height:1.55;max-width:none}
   .service-detail{grid-template-columns:minmax(0,1fr);gap:20px;padding-block:clamp(54px,7vw,78px)}
-  .service-detail-no{order:0}.service-detail-main{order:1}.service-detail-graphic,.engineering-drawing{order:2;max-width:420px;width:100%;margin:8px auto 0;transform:none}
+  .service-detail-main{order:1}.service-detail-graphic,.engineering-drawing{order:2;max-width:420px;width:100%;margin:8px auto 0;transform:none}
   .industry-block{grid-template-columns:minmax(0,1fr)}
   .industry-image{min-height:clamp(280px,42vw,360px)}
   .refinery-block .industry-copy{order:2}.refinery-block .industry-image{order:1}
@@ -407,3 +419,9 @@ p{ text-wrap:pretty; }
   .contact-hero h1{margin:48px 0 30px}
   .project-copy{min-height:0}
 }
+
+@media (min-width:375px) and (max-width:430px){.metric strong{font-size:clamp(36px,9vw,40px)}}
+@media (max-width:374px){.metrics-grid{grid-template-columns:1fr;row-gap:22px;padding:36px 0 25px}.metric{padding-left:0;border-left:0}.metric strong{font-size:clamp(42px,13vw,52px)}}
+
+/* Remove the hosting provider badge from the customer-facing site. */
+#nl-badge-frame{display:none!important}
