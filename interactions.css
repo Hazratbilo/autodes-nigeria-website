@@ -430,3 +430,21 @@ p{ text-wrap:pretty; }
 :root[data-theme="dark"] .primary-nav>a.nav-social{border-color:rgba(112,206,248,.48);color:#70cef8}
 :root[data-theme="dark"] .primary-nav>a.nav-social:hover,:root[data-theme="dark"] .primary-nav>a.nav-social:focus-visible{background:#70cef8;border-color:#70cef8;color:#0b2028}
 @media(max-width:760px){.site-header .primary-nav>a.nav-social{align-self:flex-start;margin:9px 0 7px;flex-basis:40px;width:40px;height:40px;min-width:40px;min-height:40px;padding:8px}}
+
+/* Shared outer gutters and centered section titles */
+:root{--gutter:clamp(20px,4vw,72px)}
+@media(max-width:600px){:root{--gutter:clamp(18px,5vw,24px)}}
+@media(max-width:374px){:root{--gutter:16px}}
+main .section-pad{padding-inline:var(--gutter)}
+main h2{width:100%;text-align:center;text-wrap:balance}
+.section-kicker{justify-content:center;text-align:center;gap:10px}
+.section-kicker>span:last-child{margin-left:0;text-align:center}
+.work-heading,.industry-lead,.projects-intro-layout,.values-title{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-items:start;text-align:center;gap:18px}
+.work-heading h2,.industry-lead h2,.projects-intro-layout h2,.values-title h2{max-width:100%;margin-inline:auto}
+.work-heading>p,.industry-lead>p,.projects-intro-layout>p,.values-title>p{width:min(100%,650px);max-width:650px;margin:0;text-align:left}
+.statement-layout>div{margin-inline:auto}
+.approach-layout{grid-template-columns:minmax(0,1fr);gap:36px}
+.approach-layout>div:first-child{text-align:center}
+.approach-copy{width:min(100%,760px);margin-inline:auto;padding-top:0}
+.service-detail-main h2,.industry-copy h2,.contact-details h2,.contact-form-wrap h2{align-self:center}
+.additional-copy{margin-inline:auto}

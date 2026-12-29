@@ -99,7 +99,7 @@ const renderSearchResults = () => {
     return tokens.every((token) => content.includes(token));
   }).slice(0, 8);
   if (!matches.length) {
-    searchResults.innerHTML = '<p class="search-empty">No published page or project matched that search. Try PLC, ESD, metering or automation.</p>';
+    searchResults.innerHTML = '<p class="search-empty">No page or project matched that search. Try PLC, ESD, metering or automation.</p>';
     return;
   }
   searchResults.innerHTML = matches.map((entry) => `<a role="listitem" href="${entry.href}"><strong>${escapeHTML(entry.title)}</strong><span>${escapeHTML(entry.text)}</span></a>`).join('');
