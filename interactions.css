@@ -432,9 +432,10 @@ p{ text-wrap:pretty; }
 /* Remove the hosting provider badge from the customer-facing site. */
 #nl-badge-frame{display:none!important}
 
-.primary-nav>a.nav-social{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:8px 10px;border:1px solid rgba(28,134,198,.45);color:#1c86c6;font-size:9px;font-weight:700;line-height:1;transition:background .2s,border-color .2s,color .2s}
-.primary-nav>a.nav-social:hover,.primary-nav>a.nav-social:focus-visible{background:#1c86c6;border-color:#1c86c6;color:#fff;outline:none}
-.primary-nav>a.nav-social span{font-size:10px}
+.primary-nav>a.nav-social{display:inline-flex;flex:0 0 36px;align-items:center;justify-content:center;width:36px;height:36px;min-width:36px;min-height:36px;padding:7px;border:1px solid rgba(28,134,198,.45);color:#1c86c6;line-height:1;transition:background .2s,border-color .2s,color .2s}
+.primary-nav>a.nav-social .linkedin-mark{display:block;width:20px;height:20px}
+.primary-nav>a.nav-social:hover,.primary-nav>a.nav-social:focus-visible{background:#1c86c6;border-color:#1c86c6;color:#fff}
+.primary-nav>a.nav-social:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
 :root[data-theme="dark"] .primary-nav>a.nav-social{border-color:rgba(112,206,248,.48);color:#70cef8}
 :root[data-theme="dark"] .primary-nav>a.nav-social:hover,:root[data-theme="dark"] .primary-nav>a.nav-social:focus-visible{background:#70cef8;border-color:#70cef8;color:#0b2028}
-@media(max-width:760px){.site-header .primary-nav>a.nav-social{align-self:flex-start;margin:9px 0 7px;min-height:38px;padding:10px 12px;width:max-content}}
+@media(max-width:760px){.site-header .primary-nav>a.nav-social{align-self:flex-start;margin:9px 0 7px;flex-basis:40px;width:40px;height:40px;min-width:40px;min-height:40px;padding:8px}}
