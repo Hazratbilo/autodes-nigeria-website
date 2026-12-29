@@ -24,7 +24,7 @@ if (menuButton && navigation) {
   });
 }
 
-const revealItems = document.querySelectorAll('.assembly-story, .intro-main, .signal-diagram, .signal-node, .cap-row, .work-heading, .project-feature, .approach-layout, .approach-steps, .approach-rule, .contact-bottom, .statement-layout, .about-line-diagram, .metric, .principle-grid article, .values-list > div, .mission-card, .vision-card, .service-detail, .service-detail-main, .service-detail-graphic, .service-index a, .oem-strip, .oem-support, .industry-block, .industry-additional, .industry-bridge, .bridge-steps, .project-record, .project-filters, .project-motion-layout, .contact-layout, .location-grid, .location-card, .contact-final');
+const revealItems = document.querySelectorAll('.assembly-story, .intro-main, .signal-diagram, .signal-node, .cap-row, .work-heading, .project-feature, .approach-layout, .approach-steps, .approach-rule, .contact-bottom, .statement-layout, .about-line-diagram, .metric, .principle-grid article, .values-list > div, .mission-card, .vision-card, .service-detail, .service-detail-main, .service-detail-graphic, .service-index a, .oem-strip, .oem-support, .client-showcase, .industry-block, .industry-additional, .industry-bridge, .bridge-steps, .project-record, .project-filters, .project-motion-layout, .contact-layout, .location-grid, .location-card, .contact-final');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if ('IntersectionObserver' in window && !reduceMotion) {
   const observer = new IntersectionObserver((entries, activeObserver) => {
@@ -77,8 +77,8 @@ const searchEntries = [
   { title: 'Services', href: 'services.html', text: 'Automation systems, multi-vendor automation integration, design and engineering, commissioning, operation and maintenance, major OEM support.' },
   { title: 'Industries', href: 'industries.html', text: 'Oil and gas, refineries, manufacturing, power, food and beverage, pharmaceutical industrial automation.' },
   { title: 'Contact AutoDES', href: 'contact.html', text: 'Port Harcourt office, telephone +234-811-579-1080, email info@autodesng.com and project enquiry.' },
-  { title: 'Client experience', href: 'index.html#oem-support', text: 'AutoDES reports 30+ clients. Individual client names are not published; the logo carousel shows major OEM support brands.' },
-  { title: 'OEM support and logos', href: 'index.html#oem-support', text: 'Rockwell Automation, Allen-Bradley, Emerson, Siemens, GE Intelligent Platforms, HIMA, ICONICS, smar, SyTech, Wonderwave, Unitronics.' },
+  { title: 'Esteemed clients', href: 'index.html#clients', text: 'Chevron, Eni, Shell, TotalEnergies, Seplat Energy and Aiteo are shown in AutoDES Nigeria’s client showcase.' },
+  { title: 'OEM support and logos', href: 'services.html#oem', text: 'Rockwell Automation, Allen-Bradley, Emerson, Siemens, GE Intelligent Platforms, HIMA, ICONICS, smar, SyTech, Wonderwave and Unitronics.' },
   { title: 'Upgrade of Wellhead Platform DCS/ESD/FGS Control Systems', href: 'projects.html#wellhead', text: 'Siemens PCS7 PLC modules, Allen-Bradley ControlLogix, PLC and HMI migration, functional tests and commissioning.' },
   { title: 'Repair of Power Plant Instrument Air Compressor Control System', href: 'projects.html#air-compressor', text: 'PLC troubleshooting, retrofit design, PLC logic modification, panel retrofit and pre-commissioning.' },
   { title: 'PLC5 to ControlLogix System Upgrade', href: 'projects.html#plc5-upgrade', text: 'Reverse engineering, detailed engineering, PLC and HMI application development, integrated tests and commissioning.' },
